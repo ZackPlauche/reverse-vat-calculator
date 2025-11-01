@@ -1,0 +1,13 @@
+[project]
+name = "reverse-vat-calculator"
+version = "0.1.0"
+description = "Simple reverse VAT calculator with tkinter GUI"
+requires-python = ">=3.8"
+dependencies = [
+    "requests>=2.31.0"
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
